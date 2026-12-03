@@ -1,8 +1,17 @@
-# DNA SEQUENCE ANALYZER
-# My First Bioinformatics Project
+# DNA-Sequence-Analyzer
 
-# Step 1: Enter DNA sequence
-dna = "ATGCGATACGTTAGC"
+A beginner bioinformatics project using Python to analyze DNA sequences.
+
+## Project Overview
+
+DNA (Deoxyribonucleic Acid) contains genetic
+information in the form of nucleotide sequences.
+
+The DNA Sequence Analyzer is a beginner-level
+bioinformatics project developed using Python.
+It performs basic computational analysis of DNA
+sequences by identifying nucleotide composition
+and calculating important sequence characteristics.
 
 # Step 2: Convert sequence to uppercase
 dna = dna.upper()
